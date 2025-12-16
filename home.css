@@ -1,0 +1,235 @@
+.home-section {
+    background-color: #ffd7ec;
+    /* soft light pink */
+    padding: 40px 20px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #6e4a5a;
+    /* muted dark pinkish/brownish text */
+}
+
+.home-container {
+    max-width: 400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.photo-wrapper {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 20px;
+    cursor: default;
+    border-radius: 50%;
+    border: 5px solid #ff1e8c;
+    overflow: hidden;
+    outline: none;
+}
+
+.photo-wrapper.editable:hover .photo-overlay,
+.photo-wrapper.editable:focus .photo-overlay {
+    opacity: 1;
+    visibility: visible;
+    cursor: pointer;
+}
+
+.photo-wrapper.editable {
+    cursor: pointer;
+}
+
+.photo-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 30, 140, 0.75);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 50%;
+    opacity: 0;
+    visibility: hidden;
+    user-select: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.edit-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.profile-name {
+    color: #ff1e8c;
+    /* bright pink */
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.edit-btn {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #ff1e8c;
+    transition: color 0.3s ease;
+}
+
+.edit-btn:hover,
+.edit-btn:focus {
+    color: #880e4f;
+    outline: none;
+}
+
+.profile-description {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0 auto;
+    max-width: 360px;
+    color: #6e4a5a;
+}
+
+[contenteditable="true"] {
+    border-bottom: 1.5px solid #cc3366;
+    outline: none;
+    cursor: text;
+    padding: 2px 4px;
+    border-radius: 3px;
+    background-color: #fff0f6;
+}
+
+.action-buttons {
+    margin-top: 20px;
+}
+
+.action-buttons.hidden {
+    display: none;
+}
+
+.submit-btn,
+.cancel-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 8px;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+    background-color: #cc3366;
+    color: white;
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+    background-color: #880e4f;
+    outline: none;
+}
+
+.cancel-btn {
+    background-color: #ddd;
+    color: #333;
+}
+
+.cancel-btn:hover,
+.cancel-btn:focus {
+    background-color: #bbb;
+    outline: none;
+}
+
+.toggle-label {
+    user-select: none;
+    font-weight: 600;
+    color: #ff1e8c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.toggle-label input[type="checkbox"] {
+    cursor: pointer;
+    vertical-align: middle;
+    margin-right: 6px;
+    width: 18px;
+    height: 18px;
+}
+
+/* The switch - the box around the slider */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The slider - background track */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: gray;
+    border-radius: 34px;
+    transition: background-color 0.4s;
+}
+
+/* The circle inside the slider */
+.slider::before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.4s;
+}
+
+/* When checked, change background and move circle */
+.switch input:checked+.slider {
+    background-color: gray;
+}
+
+.switch input:checked+.slider::before {
+    transform: translateX(22px);
+}
+
+/* Basic toggle container styling as from your previous toggle CSS, with added color change */
+.switch input:checked+.slider {
+    background-color: #ff1e8c;
+    /* bright pink background when ON */
+}
+
+.switch input:not(:checked)+.slider {
+    background-color: gray;
+    /* gray background when OFF */
+}
+
+/* The toggle knob remains white, no change needed */

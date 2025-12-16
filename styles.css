@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff5f7; /* very light pink background */
+}
+
+nav {
+  background-color: #ffe6f0; /* soft light pink */
+  padding: 12px 0;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(255, 182, 193, 0.3); /* subtle pink shadow */
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  font-weight: 700;
+  color: #cc3366; /* medium pink */
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  display: inline-block;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+  background-color: #f8bbd0; /* lighter pink on hover */
+  color: #880e4f; /* dark pink text on hover */
+  cursor: pointer;
+  outline: none;
+}
+nav {
+  position: relative; /* for positioning the login button */
+  background-color: #ffe6f0; /* soft pink */
+  padding: 12px 0;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(255, 182, 193, 0.3);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+/* Existing nav links styles kept from before */
+/* ... */
+
+/* Login button wrapper */
+.login-button {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.login-button button {
+  font-weight: 700;
+  color: #cc3366;
+  background-color: transparent;
+  border: 2px solid #cc3366;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  display: inline-block;
+}
+
+.login-button button:hover,
+.login-button button:focus {
+  background-color: #cc3366;
+  color: #fff;
+  border-color: #cc3366;
+  cursor: pointer;
+  outline: none;
+}
+.footer {
+  background: #fff;
+  padding: 2rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.footer-link h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #b22257;
+}
+
+.footer-link a {
+  margin: 0 1rem;
+  color: #ff4da6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.footer-link a:hover {
+  color: #e60073;
+}
+.contact form {
+  background: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 800px;
+  margin: 0.5rem auto; /* small gap and centered */
+  text-align: center;
+}
+.contact h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0rem;
+  color: #b22257;
+  text-align: center;
+}
+.contact input,
+.contact textarea,
+.contact button {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-family: inherit;
+}
+
+.contact button {
+  background: #ff4da6;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #e60073;
+}

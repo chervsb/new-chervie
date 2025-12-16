@@ -1,0 +1,239 @@
+.about-section {
+    max-width: 100vw;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #6e0048;
+    text-align: center;
+    position: relative; /* Copied from home.css for positioning */
+}
+
+.about-section h2 {
+    font-weight: 700;
+    color: #a32f5f;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.about-description {
+    max-width: 650px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #6e0048cc;
+}
+
+.schools-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.school-item {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(163, 47, 95, 0.15);
+    background: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.school-item:hover,
+.school-item:focus-within {
+    transform: scale(1.05);
+    outline: none;
+}
+
+.school-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 20px;
+    user-select: none;
+}
+
+.school-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 10px;
+    background-color: rgba(163, 47, 95, 0.85);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    user-select: none;
+    text-align: center;
+}
+
+.school-item:hover .school-overlay,
+.school-item:focus-within .school-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.school-name-input,
+.school-year-input {
+    width: 80%;
+    padding: 4px 6px;
+    font-size: 1rem;
+    margin: 4px 10%;
+    border: 1.5px solid #cc3366;
+    border-radius: 5px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.school-name-input:focus,
+.school-year-input:focus {
+    border-color: #ff1e8c;
+    background-color: #fff0f6;
+}
+
+.edit-btn {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #ff1e8c;
+    transition: color 0.3s ease;
+    /* Copied from home.css; no absolute positioning */
+}
+
+.edit-btn:hover,
+.edit-btn:focus {
+    color: #880e4f;
+    outline: none;
+}
+
+.action-buttons {
+    margin-top: 20px;
+}
+
+.action-buttons.hidden {
+    display: none;
+}
+
+.submit-btn,
+.cancel-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 10px;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+    background-color: #cc3366;
+    color: white;
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+    background-color: #880e4f;
+    outline: none;
+}
+
+.cancel-btn {
+    background-color: #ddd;
+    color: #333;
+}
+
+.cancel-btn:hover,
+.cancel-btn:focus {
+    background-color: #bbb;
+    outline: none;
+}
+
+/* Copied switch/toggle styles from home.css */
+.toggle-label {
+    user-select: none;
+    font-weight: 600;
+    color: #ff1e8c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.toggle-label input[type="checkbox"] {
+    cursor: pointer;
+    vertical-align: middle;
+    margin-right: 6px;
+    width: 18px;
+    height: 18px;
+}
+
+/* The switch - the box around the slider */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The slider - background track */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: gray;
+    border-radius: 34px;
+    transition: background-color 0.4s;
+}
+
+/* The circle inside the slider */
+.slider::before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.4s;
+}
+
+/* When checked, change background and move circle */
+.switch input:checked+.slider {
+    background-color: gray;
+}
+
+.switch input:checked+.slider::before {
+    transform: translateX(22px);
+}
+
+/* Basic toggle container styling as from your previous toggle CSS, with added color change */
+.switch input:checked+.slider {
+    background-color: #ff1e8c;
+    /* bright pink background when ON */
+}
+
+.switch input:not(:checked)+.slider {
+    background-color: gray;
+    /* gray background when OFF */
+}
+
+/* The toggle knob remains white, no change needed */
